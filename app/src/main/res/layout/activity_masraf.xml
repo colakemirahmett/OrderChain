@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- En üstteki TextView -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MASRAF"
+        android:textAlignment="center"
+        android:textStyle="italic"
+        android:textSize="25dp"
+        android:paddingBottom="20dp"
+        />
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        />
+
+    <!-- İki EditText yan yana -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Masrafa isim"
+            android:id="@+id/siparisName"
+            android:textStyle="italic"
+            android:padding="8dp"
+            android:inputType="text"
+            />
+
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="0.0TL"
+            android:id="@+id/siparisNametl"
+            android:padding="8dp"
+            android:inputType="numberDecimal"
+            />
+    </LinearLayout>
+
+    <!-- Mesafe -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="16dp"
+        />
+
+    <!-- Button -->
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kaydet"
+        android:id="@+id/kaydetButton"
+        android:onClick="save"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"
+        />
+
+</LinearLayout>

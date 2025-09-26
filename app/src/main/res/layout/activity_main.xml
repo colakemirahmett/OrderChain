@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="100dp"
+    tools:context=".MainActivity"
+    android:background="#FAFAFA">
+
+
+
+
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NASİP"
+        android:onClick="nasip"
+        android:layout_marginBottom="16dp"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SANCAKTUTAN"
+        android:onClick="sancaktutan"
+        android:textStyle="italic"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/custom_button_background"/>
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CANEL"
+        android:onClick="canel"
+        android:layout_marginBottom="16dp"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+    <Button
+        android:id="@+id/button9"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ARİF"
+        android:onClick="arif"
+        android:layout_marginBottom="16dp"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KARALİ"
+        android:onClick="karali"
+        android:layout_marginBottom="16dp"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+
+    <Button
+        android:id="@+id/button7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:onClick="showorder"
+        android:text="SİPARİŞ SAYFASI"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+    <Button
+        android:id="@+id/button14"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:onClick="siparisgecmisim"
+        android:text="SİPARİŞ GEÇMİŞİM"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+
+    <Button
+        android:id="@+id/button5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GÜN SONU"
+        android:onClick="show"
+        android:layout_marginBottom="16dp"
+        android:textStyle="italic"
+        android:background="@drawable/custom_button_background"/>
+
+
+
+
+
+</LinearLayout></ScrollView>

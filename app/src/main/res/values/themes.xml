@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.KRALTUNA" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#FDFDFD</item>
+
+    </style>
+
+    <style name="Theme.KRALTUNA" parent="Base.Theme.KRALTUNA" />
+</resources>
